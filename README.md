@@ -3,14 +3,19 @@
   <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg">
   <img src="./dark_mode.svg" alt="Gyan Sharma profile README">
 </picture>
-
 <p align="center">
-  <a href="https://github.com/Playroom021">@Playroom021  </a>
+  <a href="https://github.com/Playroom021">
+    <img src="https://img.shields.io/badge/@Playroom021-161b22?style=for-the-badge&logo=github&logoColor=4ade80" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://portfolio-gs-five.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=facc15" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://cattle-eye2-0.vercel.app/">
+    <img src="https://img.shields.io/badge/CattleEye-161b22?style=for-the-badge&logo=leaflet&logoColor=38bdf8" alt="CattleEye" />
+  </a>
 </p>
-<p align ="center">
-  <a href="https://portfolio-gs-five.vercel.app/">  #Portfolio</a>
-</p>
-
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Playroom021/Playroom021/main/dark_mode.svg?v=2">
